@@ -1,0 +1,32 @@
+{
+  "name": "moogu",
+  "version": "1.0.0",
+  "description": "图片压缩脚手架工具 - 支持有损/无损压缩、格式转换、批量处理",
+  "bin": {
+    "moogu": "./dist/index.js"
+  },
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["image", "compress", "sharp", "cli"],
+  "author": "Moogu",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "sharp": "^0.33.5",
+    "got": "^14.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0"
+  }
+}
